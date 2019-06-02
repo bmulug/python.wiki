@@ -16,5 +16,5 @@ sudo easy_install virtualenv
 
 pip install requests
 pip install BeautifulSoup
-
+pip install BeautifulSoup4
 
