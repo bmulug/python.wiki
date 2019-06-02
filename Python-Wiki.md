@@ -14,3 +14,7 @@ print(sys.executable)
 cd /Users/user/dev/trydjango
 sudo easy_install virtualenv
 
+pip install requests
+pip install BeautifulSoup
+
+
