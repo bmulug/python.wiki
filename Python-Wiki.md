@@ -21,3 +21,4 @@ Applications -> Anaconda navigator
 Launch jupyter notebook
 /Users/bmulugu/Desktop/Personal/AIMLPythonUdemy
 Launch Spyder
+installing kite and copilot for  other packages to be available
