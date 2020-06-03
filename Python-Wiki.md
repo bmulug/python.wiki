@@ -17,4 +17,5 @@ pip install BeautifulSoup4
 
 Using Anaconda - Jupyter
 Applications -> Anaconda navigator
+Launch jupyter notebook
 
