@@ -1,11 +1,8 @@
 Welcome to the python wiki!
 
-Ctrl C
-exit()
-
+Ctrl C or exit()
 homebrew installs in /usr/local/Cellar
 homebrew info pyqt - to find info on any component
-
 To check what python is using : 
 import sys
 print(sys.executable)
@@ -17,4 +14,7 @@ sudo easy_install virtualenv
 pip install requests
 pip install BeautifulSoup
 pip install BeautifulSoup4
+
+Using Anaconda - Jupyter
+Applications -> Anaconda navigator
 
