@@ -16,6 +16,7 @@ pip install BeautifulSoup
 pip install BeautifulSoup4
 
 Udemy
+Use any tool : Google Collaborator , Anaconda -Jupyter or Spyder
 Using Anaconda - Jupyter
 Applications -> Anaconda navigator
 Launch jupyter notebook
