@@ -15,11 +15,3 @@ pip install requests
 pip install BeautifulSoup
 pip install BeautifulSoup4
 
-Udemy
-Use any tool : Google Collaborator , Anaconda -Jupyter or Spyder
-Using Anaconda - Jupyter
-Applications -> Anaconda navigator
-Launch jupyter notebook
-/Users/bmulugu/Desktop/Personal/AIMLPythonUdemy
-Launch Spyder
-installing kite and copilot for  other packages to be available
