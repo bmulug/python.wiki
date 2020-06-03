@@ -15,7 +15,9 @@ pip install requests
 pip install BeautifulSoup
 pip install BeautifulSoup4
 
+Udemy
 Using Anaconda - Jupyter
 Applications -> Anaconda navigator
 Launch jupyter notebook
-
+/Users/bmulugu/Desktop/Personal/AIMLPythonUdemy
+Launch Spyder
